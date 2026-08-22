@@ -1,0 +1,28 @@
+{
+  "bpm": 120,
+  "notes": [
+    { "pitch": 7, "beats": 1 },
+    { "pitch": 6, "beats": 1 },
+    { "pitch": 7, "beats": 1 },
+    { "pitch": 3, "beats": 1 },
+    { "pitch": 5, "beats": 2 },
+    { "pitch": 6, "beats": 2 },
+
+    { "pitch": 7, "beats": 1 },
+    { "pitch": 6, "beats": 1 },
+    { "pitch": 7, "beats": 1 },
+    { "pitch": 3, "beats": 1 },
+    { "pitch": 5, "beats": 2 },
+    { "pitch": 6, "beats": 2 },
+
+    { "pitch": 7, "beats": 0.5 },
+    { "pitch": 6, "beats": 0.5 },
+    { "pitch": 5, "beats": 1 },
+    { "pitch": 3, "beats": 4 },
+
+    { "pitch": 7, "beats": 0.5 },
+    { "pitch": 6, "beats": 0.5 },
+    { "pitch": 5, "beats": 1 },
+    { "pitch": 3, "beats": 4 }
+  ]
+}
