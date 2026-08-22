@@ -1,0 +1,273 @@
+{
+  "bpm": 74.0,
+  "notes": [
+    { 
+      "pitch": 4,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 6, 
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 11,
+      "beats": 0.5
+    },
+    { 
+      "pitch": 12,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 13,
+      "beats": 0.5
+    }, 
+    {
+      "pitch": 12,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 11,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 8,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 7,
+      "beats": 0.5
+    },
+    {
+      "pitch": 9,
+      "beats": 0.5
+    },
+    {
+      "pitch": 13,
+      "beats": 0.5
+    },
+    {
+      "pitch": 15,
+      "beats": 0.5
+    },
+    {
+      "pitch": 13,
+      "beats": 0.5
+    },
+    {
+      "pitch": 11,
+      "beats": 2
+    },
+    { 
+      "pitch": 4,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 6, 
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 11,
+      "beats": 0.5
+    },
+    { 
+      "pitch": 12,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 13,
+      "beats": 0.5
+    }, 
+    {
+      "pitch": 12,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 11,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 8,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 7,
+      "beats": 0.5
+    },
+    {
+      "pitch": 9,
+      "beats": 0.5
+    },
+    {
+      "pitch": 13,
+      "beats": 0.5
+    },
+    {
+      "pitch": 15,
+      "beats": 0.5
+    },
+    {
+      "pitch": 13,
+      "beats": 0.5
+    },
+    {
+      "pitch": 11,
+      "beats": 2
+    },
+    {
+      "pitch": 13,
+      "beats": 3
+    },
+    {
+      "pitch": 14,
+      "beats": 1
+    },
+    {
+      "pitch": 12,
+      "beats": 3
+    },
+    {
+      "pitch": 11,
+      "beats": 0.5
+    },
+    {
+      "pitch": 12,
+      "beats": 0.5
+    },
+    {
+      "pitch": 13,
+      "beats": 3
+    },
+    {
+      "pitch": 15,
+      "beats": 0.5
+    },
+    {
+      "pitch": 16,
+      "beats": 1
+    },
+    {
+      "pitch": 12,
+      "beats": 2
+    },
+    {
+      "pitch": 16,
+      "beats": 0.5
+    },
+    {
+      "pitch": 18,
+      "beats": 0.5
+    },
+    {
+      "pitch": 20,
+      "beats": 1
+    },
+    {
+      "pitch": 19,
+      "beats": 0.5
+    },
+    {
+      "pitch": 17,
+      "beats": 1
+    },
+    {
+      "pitch": 14,
+      "beats": 0.5
+    },
+    {
+      "pitch": 15,
+      "beats": 4
+    },
+    {
+      "pitch": 20,
+      "beats": 1
+    },
+    {
+      "pitch": 19,
+      "beats": 1
+    },
+    {
+      "pitch": 17,
+      "beats": 1
+    },
+    {
+      "pitch": 14,
+      "beats": 0.5
+    },
+    {
+      "pitch": 15,
+      "beats": 3
+    },
+    {
+      "pitch": 14,
+      "beats": 1
+    },
+    {
+      "pitch": 11,
+      "beats": 4
+    },
+    { 
+      "pitch": 4,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 6, 
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 11,
+      "beats": 0.5
+    },
+    { 
+      "pitch": 12,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 13,
+      "beats": 0.5
+    }, 
+    {
+      "pitch": 12,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 11,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 8,
+      "beats": 0.5
+    }, 
+    { 
+      "pitch": 4,
+      "beats": 0.5
+    },
+    {
+      "pitch": 6,
+      "beats": 0.5
+    },
+    {
+      "pitch": 11,
+      "beats": 0.5
+    },
+    {
+      "pitch": 12,
+      "beats": 0.5
+    },
+    {
+      "pitch": 13,
+      "beats": 0.5
+    },
+    {
+      "pitch": 15,
+      "beats": 0.5
+    },
+    {
+      "pitch": 18,
+      "beats": 0.5
+    },
+    {
+      "pitch": 20,
+      "beats": 0.5
+    }
+  ]
+}
